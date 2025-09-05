@@ -35,3 +35,5 @@ Effective palisade fencing is not just about selecting a strong barrier—it’s
 
 P&C Fencing Pty Ltd 5 York Rd, Ingleburn NSW 2565, 
 Australia +61296051111
+<img width="940" height="788" alt="Palisade Fencing 1" src="https://github.com/user-attachments/assets/81da0161-1674-4fd6-8dec-dd7cd615deed" />
+
