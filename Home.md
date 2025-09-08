@@ -1,6 +1,7 @@
 # Design and Layout Tips for Effective Palisade Fencing
 When property managers or security officers search for[ Palisade Fencing near me](https://maps.app.goo.gl/RpVoPB9FwrELtPgt8), they are often looking for more than just a strong barrier—they want a perimeter solution that combines durability, safety, and smart design. Palisade fencing is highly regarded for protecting high-risk sites, and the way it is designed and laid out can significantly influence its effectiveness. From spacing and height to integration with gates and surveillance, careful planning ensures that the fencing delivers optimal security.
-<img width="940" height="788" alt="Palisade Fencing 1" src="https://github.com/user-attachments/assets/5b9c4338-fd5b-46b7-a59f-788bfc285e80" />
+
+<img width="720" height="540" alt="palisade fencing" src="https://github.com/user-attachments/assets/153019d7-9b47-43a4-b654-4c909e40606e" />
 
 
 ## Understanding the Basics of Palisade Fencing
